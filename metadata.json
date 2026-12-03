@@ -1,0 +1,6 @@
+{
+  "name": "Latihan SAS Fisika Kelas X - SMA Muhammadiyah Batam",
+  "description": "Aplikasi Latihan Sumatif Akhir Semester (SAS) Fisika Kelas X SMA Muhammadiyah Batam. Belajar, Bernalar, dan Memahami Fisika.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
